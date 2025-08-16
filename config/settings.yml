@@ -1,0 +1,11 @@
+plugins:
+  tencent_sms_enabled: { default: true, client: true }
+  tencent_sms_debug_mode: { default: true, client: true }
+  tencent_sms_secret_id: { default: "", client: true }
+  tencent_sms_secret_key: { default: "", client: true }
+  tencent_sms_region: { default: "ap-guangzhou", client: true }
+  tencent_sms_sdk_app_id: { default: "", client: true }
+  tencent_sms_sign_name: { default: "", client: true }
+  tencent_sms_template_id: { default: "", client: true }
+  tencent_sms_wordpress_sso_url: { default: "", client: true }
+  tencent_sms_wordpress_sso_secret: { default: "", client: true }
